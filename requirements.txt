@@ -1,0 +1,9 @@
+# Dependencies imported by the seven simulation notebooks.
+numpy
+scipy
+matplotlib
+numba
+pillow
+cmasher
+tqdm
+jupyter
